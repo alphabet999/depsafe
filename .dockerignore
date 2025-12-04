@@ -1,0 +1,40 @@
+# Version control
+.git
+.gitignore
+
+# Node.js
+node_modules
+npm-debug.log
+yarn-error.log
+.next
+out
+build
+
+# Python
+venv
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.tox
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.pytest_cache
+
+# OS
+.DS_Store
+Thumbs.db
+
+# DepSafe specific
+depsafe_workspace
+*.db
+*.sqlite3

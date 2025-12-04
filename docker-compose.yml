@@ -1,0 +1,44 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: depsafe-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./certs:/app/certs
+      - depsafe_data:/app/depsafe_workspace
+    environment:
+      - SECRET_KEY=production_secret_key_change_this
+      - DEPSAFE_API_URL=https://localhost:8000
+      - DEPSAFE_DB_PATH=/app/depsafe_scans.db
+    restart: unless-stopped
+
+  dashboard:
+    build:
+      context: ./dashboard
+      args:
+        NEXT_PUBLIC_API_URL: https://localhost:8000
+    container_name: depsafe-dashboard
+    environment:
+      - NEXT_PUBLIC_API_URL=https://localhost:8000
+      - SERVER_HOST=0.0.0.0
+    volumes:
+      - ./certs:/certs
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:alpine
+    container_name: depsafe-proxy
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf
+      - ./certs:/etc/nginx/certs
+    depends_on:
+      - dashboard
+    restart: unless-stopped
+
+volumes:
+  depsafe_data:

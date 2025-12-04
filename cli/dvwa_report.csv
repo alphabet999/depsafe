@@ -1,0 +1,19 @@
+DepSafe Vulnerability Scan Report
+Repository,digininja/DVWA
+Repository URL,https://github.com/digininja/DVWA
+Provider,GITHUB
+Scan Date,2025-12-01T16:26:28.790982+00:00
+Total Dependencies,1
+Scan ID,#60
+
+Vulnerability Summary
+Severity,Count
+Critical,0
+High,0
+Medium,0
+Low,0
+None,1
+
+Detailed Vulnerability Report
+Package,Version,Severity,CVE/ID,Fixed In,Ecosystem,Description
+zircote/swagger-php,4.10,NONE,—,—,Packagist,

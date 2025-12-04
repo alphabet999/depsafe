@@ -1,0 +1,33 @@
+# === Core Framework ===
+fastapi==0.115.0
+uvicorn[standard]==0.30.1
+
+# === Async Networking / HTTP ===
+httpx==0.27.2
+aiofiles==24.1.0
+
+# === Git Operations ===
+GitPython==3.1.43
+
+# === Data / JSON handling ===
+pydantic==2.8.2
+aiosqlite==0.20.0
+
+# === Logging & Utilities ===
+python-multipart==0.0.18
+requests==2.32.4
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+argon2-cffi==23.1.0
+reportlab==4.0.7
+
+# === For Optional Auto-Fix (Dependency Editing & Diffing) ===
+packaging==24.1
+deepdiff==8.6.1
+tomlkit==0.13.2
+pyyaml==6.0.2
+
+# === Testing / Local Debugging ===
+pytest==8.3.3
+anyio==4.4.0
+cryptography==42.0.5

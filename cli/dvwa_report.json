@@ -1,0 +1,33 @@
+{
+  "report_metadata": {
+    "generated_at": "2025-12-01T16:44:09.645044",
+    "scan_id": 61,
+    "repository": "digininja/DVWA",
+    "repository_url": "https://github.com/digininja/DVWA",
+    "provider": "github",
+    "scan_type": "repo",
+    "scan_date": "2025-12-01T16:43:53.582453+00:00",
+    "total_dependencies": 1
+  },
+  "summary": {
+    "CRITICAL": 0,
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0,
+    "NONE": 1
+  },
+  "results": [
+    {
+      "package": "zircote/swagger-php",
+      "version": "4.10",
+      "severity": "NONE",
+      "cve": "\u2014",
+      "fixed_in": "\u2014",
+      "ecosystem": "Packagist",
+      "description": ""
+    }
+  ],
+  "metadata": {
+    "timestamp": "now"
+  }
+}
